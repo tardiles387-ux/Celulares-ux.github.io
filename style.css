@@ -1,0 +1,264 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 10%;
+	background: #111;
+	color: white;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	margin-left: 20px;
+}
+
+nav a:hover {
+	color: #f39c12;
+}
+
+h1, h2, h3 {
+	margin: 0;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+.hero {
+	background: url('hero.jpeg') center/cover no-repeat;
+	text-align: center;
+	padding: 140px 20px;
+	position: relative;
+	color: white;
+}
+
+.hero::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: rgba(0,0,0,0.5);
+}
+
+.hero h1, .hero p, .hero a {
+	position: relative;
+	z-index: 1;
+}
+
+.hero h1 {
+	font-size: 48px;
+	margin-bottom: 20px;
+}
+
+.hero p {
+	font-size: 20px;
+	margin-bottom: 30px;
+}
+
+.hero a {
+	background: #e10600;
+	color: white;
+	padding: 18px 30px;
+	border-radius: 8px;
+	font-weight: bold;
+	font-size: 18px;
+	transition: 0.3s;
+}
+
+.hero a:hover {
+	background: #b80000;
+}
+
+.whatsapp-float {
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	background: #25D366;
+	color: white;
+	padding: 12px 18px;
+	border-radius: 30px;
+	font-weight: bold;
+	z-index: 999;
+}
+
+.servicios {
+	padding: 80px 20px;
+	text-align: center;
+	background: white;
+}
+
+.servicios h2 {
+	margin-bottom: 40px;
+}
+
+.servicios-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	justify-content: center;
+}
+
+.servicio {
+	background: white;
+	padding: 25px;
+	width: 280px;
+	border-radius: 12px;
+	box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+	transition: 0.3s;
+}
+
+.servicio:hover {
+	transform: translateY(-5px);
+}
+
+.servicio img {
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+	border-radius: 8px;
+	margin: 10px 0;
+}
+
+.servicio h3 {
+	margin-top: 10px;
+	font-size: 20px;
+}
+
+.servicio p {
+	font-size: 16px;
+	margin: 8px 0;
+}
+
+.productos {
+	padding: 80px 20px;
+	text-align: center;
+	background: white;
+}
+
+.productos h2 {
+	margin-bottom: 40px;
+}
+
+.productos-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	justify-content: center;
+}
+
+.producto {
+	background: white;
+	padding: 25px;
+	width: 280px;
+	border-radius: 12px;
+	box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+	transition: 0.3s;
+}
+
+.producto:hover {
+	transform: translateY(-5px);
+}
+
+.producto h3 {
+	margin-top: 10px;
+	font-size: 20px;
+}
+
+.producto p {
+	font-size: 16px;
+	margin: 8px 0;
+}
+
+.ventajas {
+	padding: 70px 20px;
+	text-align: center;
+	background: #f8f8f8;
+}
+
+.ventajas h2 {
+	margin-bottom: 40px;
+}
+
+.ventajas-container {
+	display: flex;
+	justify-content: center;
+}
+
+.ventajas-container ul {
+	list-style: none;
+	padding: 0;
+}
+
+.ventajas-container ul li {
+	background: white;
+	padding: 20px;
+	margin: 10px 0;
+	border-radius: 8px;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+	transition: 0.3s;
+}
+
+.ventajas-container ul li:hover {
+	transform: translateY(-3px);
+}
+
+.cta {
+	padding: 70px 20px;
+	text-align: center;
+	background: #111;
+	color: white;
+}
+
+.contacto {
+	padding: 70px 20px;
+	text-align: center;
+	background: white;
+}
+
+.contacto h2 {
+	margin-bottom: 20px;
+}
+
+footer {
+	margin-top: 40px;
+	text-align: center;
+	font-size: 14px;
+	padding: 20px;
+	background: #f2f2f2;
+	color: #555;
+}
+
+@media (max-width: 768px) {
+	.hero {
+		padding: 90px 20px;
+	}
+
+	.hero h1 {
+		font-size: 30px;
+	}
+
+	.hero p {
+		font-size: 16px;
+	}
+
+	.productos-container, .ventajas-container {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.producto, .ventajas-container ul li {
+		width: 90%;
+		max-width: 350px;
+	}
+}
